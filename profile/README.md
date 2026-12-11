@@ -21,6 +21,12 @@ composer require lakeview/laravel-sdk
 go install github.com/withlakeview/lakeview-export@latest
 ```
 
+**[soniox-go](https://github.com/withlakeview/soniox-go)**: an unofficial Go client for [Soniox](https://soniox.com)'s real-time speech-to-text and text-to-speech APIs. [Reference and examples on pkg.go.dev](https://pkg.go.dev/github.com/withlakeview/soniox-go).
+
+```sh
+go get github.com/withlakeview/soniox-go
+```
+
 ## Contact
 
 support@withlakeview.com

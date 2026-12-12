@@ -25,8 +25,6 @@ Official clients for the Lakeview API. All four cover the whole API and pass the
 go install github.com/withlakeview/lakeview-export@latest
 ```
 
-**[soniox-go](https://github.com/withlakeview/soniox-go)**: an unofficial Go client for [Soniox](https://soniox.com)'s real-time speech-to-text and text-to-speech APIs. [Reference on pkg.go.dev](https://pkg.go.dev/github.com/withlakeview/soniox-go).
-
 ## Contact
 
 support@withlakeview.com
